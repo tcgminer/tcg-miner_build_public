@@ -1,0 +1,19 @@
+# --- Signing keys (NEVER COMMIT) ---
+*.keystore
+*.jks
+*.p12
+keystore.properties
+key.properties
+
+# --- Build artifacts ---
+*.apk
+*.aab
+*.apks
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+*.log

@@ -1,0 +1,14 @@
+{
+  "fallbackType": "webview",
+  "generatorApp": "solana-mobile",
+  "host": "tcgminer.fun",
+  "launcherName": "TCG Miner",
+  "name": "TCG Miner",
+  "packageId": "fun.tcgminer.app",
+  "startUrl": "/?platform=seeker",
+  "webManifestUrl": "https://tcgminer.fun/manifest.webmanifest",
+  "signingKey": {
+    "alias": "tcg-miner-production",
+    "path": "../tcg-miner-production.keystore"
+  }
+}
